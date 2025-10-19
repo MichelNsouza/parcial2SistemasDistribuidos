@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-mail na Fila</title>
+    <style>
+        body { 
+            font-family: Arial;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+        .container { 
+            max-width: 600px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .icon { font-size: 80px; margin-bottom: 20px; animation: bounce 1s infinite; }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        h1 { color: #333; margin-bottom: 10px; }
+        p { color: #666; line-height: 1.6; margin-bottom: 20px; }
+        .badge { background: #11998e; color: white; padding: 5px 15px; border-radius: 20px; font-size: 12px; margin-bottom: 15px; display: inline-block; }
+        .info-box {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid #4caf50;
+            text-align: left;
+        }
+        a { 
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            margin: 5px;
+        }
+        a:hover { transform: translateY(-2px); box-shadow: 0 10px 20px rgba(17, 153, 142, 0.3); }
+        .links { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="badge">ATIVIDADE 2</div>
+        <div class="icon">🐰</div>
+        <h1>E-mail Adicionado à Fila!</h1>
+        <p>Sua mensagem foi recebida e será processada em segundo plano.</p>
+        
+        <div class="info-box">
+            <strong>🔄 Como funciona:</strong><br><br>
+            1. Sua mensagem foi armazenada na fila RabbitMQ<br>
+            2. O consumidor está processando em background<br>
+            3. O e-mail será enviado automaticamente<br>
+            4. Sistema tolerante a falhas e escalável
+        </div>
+
+        <div class="links">
+            <a href="index.html">← Enviar Outro E-mail</a>
+        </div>
+    </div>
+</body>
+</html>
